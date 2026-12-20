@@ -665,4 +665,5 @@ let initialWatch=new URLSearchParams(location.search).get("watch");
 if(initialWatch){const cached=videos().find(x=>String(x.id)===initialWatch&&x.published);if(cached)watch(cached);else render();}else render();
 loadPublicVideos();
 </script>
+ <script src="/home-redesign.js"></script>
 </body></html>
