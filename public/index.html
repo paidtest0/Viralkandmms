@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="google-site-verification" content="awtyPnrJIT6Pzj0ahNulq6bxwUeggL3qwZz22W7aN6w">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d14"><meta name="description" content="MyDesi69 — adult-only video discovery. Consent, privacy and distribution rights matter."><meta name="keywords" content="MyDesi69, video discovery, categories, tags"><meta property="og:type" content="website"><meta property="og:site_name" content="MyDesi69"><meta property="og:title" content="MyDesi69 — Discover"><meta property="og:description" content="Discover videos by category and tags on MyDesi69."><meta property="og:url" content="https://mydesi69.page.gd/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="apple-touch-icon" href="assets/favicon.svg"><title>MyDesi69 — Premium Video Library</title>
+<style>
+:root{--bg:#fff;--line:#e8e8e8;--text:#222;--muted:#777;--accent:#e34b67}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.head{max-width:1180px;margin:auto;padding:11px 16px;display:flex;align-items:center;gap:18px}
+.logo{font-weight:900;font-size:27px;letter-spacing:-1.2px;white-space:nowrap;color:#222}.logo b{color:var(--accent)}
+.search{margin-left:auto;width:min(520px,72%);display:flex;gap:0}
+.search input{width:100%;height:39px;background:#fafafa;border:1px solid #ddd;border-right:0;color:#222;border-radius:4px 0 0 4px;padding:8px 12px;outline:0}
+.search input:focus{border-color:#aaa}.search-btn{width:48px;border:1px solid #222;background:#222;color:#fff;border-radius:0 4px 4px 0;font-size:24px;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:15px 16px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px;row-gap:19px}
+.post{min-width:0;background:#fff;border:0;border-radius:0;overflow:hidden}
+.thumb{aspect-ratio:16/9;background:#eee;position:relative;overflow:hidden;display:block}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#eee}
+.thumb .fallback{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#25202a,#4a3447);color:#e7dbe5;font-size:12px}
+.duration{position:absolute;right:5px;bottom:5px;background:#111d;color:white;font-size:11px;padding:2px 5px;border-radius:2px;z-index:2}
+.post-body{padding:7px 0 0}.post h3{font-size:13px;line-height:1.35;font-weight:600;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:11px;color:#888}.post-actions,.feed-head{display:none}.tagrow{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tag{display:inline-block;padding:3px 8px;border:1px solid #343b4c;border-radius:20px;background:#171c28;color:#c8d2e8;font-size:11px}.card-tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}.card-tags .tag{font-size:10px;padding:2px 6px}.category-nav{display:flex;gap:7px;overflow-x:auto;padding:8px 0 12px;scrollbar-width:thin}.category-nav a{white-space:nowrap;border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:12px;background:#fafafa}.category-nav a.active{background:#222;color:#fff;border-color:#222}
+.pager{display:flex;justify-content:center;gap:6px;margin:25px 0 12px;flex-wrap:wrap}
+.btn{border:1px solid #ddd;background:#fff;color:#333;padding:7px 11px;border-radius:3px;cursor:pointer}
+.btn.active,.btn.primary{background:#222;color:#fff;border-color:#222}
+.ad-slot{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:0;min-width:0;margin:14px auto;padding:8px;overflow:hidden;background:transparent;border:0;max-width:100%}.ad-slot script{max-width:100%}.ad-label{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#7d879d;margin:0 0 5px}.ad-slot iframe{max-width:100%;border:0}
+.ad-slot iframe{max-width:100%;border:0}
+.empty{padding:35px 12px;text-align:center;color:#777;grid-column:1/-1}
+.watch-layout{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:20px;align-items:start}.watch-main{min-width:0}
+.player{width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}.player iframe,.player video{width:100%;height:100%;border:0;display:block}
+.watch-title{font-size:21px;line-height:1.3;margin:13px 0 6px}.watch-meta{display:flex;gap:10px;flex-wrap:wrap;color:#777;font-size:12px}
+.watch-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.description{color:#555;font-size:13px}.related{margin-top:22px}.related h2{font-size:17px}
+.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.side-ads{display:flex;flex-direction:column;gap:14px}
+.report{margin-top:15px;background:#fafafa;border:1px solid #e5e5e5;padding:13px;border-radius:4px}
+.report select,.report textarea{width:100%;margin:6px 0;background:white;color:#222;border:1px solid #ddd;padding:9px}
+.footer{border-top:1px solid var(--line);color:#777;text-align:center;padding:18px 12px 22px;font-size:11px;margin-top:25px}
+.footer-links{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.footer-btn{display:inline-block;border:1px solid #ddd;background:#fff;color:#444;padding:7px 12px;border-radius:3px;cursor:pointer;font-size:12px}
+.modal{position:fixed;inset:0;background:#0008;z-index:50;display:grid;place-items:center;padding:18px}
+.modal[hidden]{display:none}.modal-card{background:#e1e2e5;color:#222;width:min(520px,100%);max-height:80vh;overflow:auto;padding:22px;border-radius:7px;position:relative}
+.modal-card h2{margin:0 30px 12px 0;font-size:19px}.modal-card p{font-size:13px;color:#555;line-height:1.6}
+.modal-close{position:absolute;right:12px;top:8px;border:0;background:none;font-size:27px;cursor:pointer;color:#555}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.watch-layout{grid-template-columns:1fr}.side-ads{flex-direction:row;justify-content:center;flex-wrap:wrap}}
+@media(max-width:620px){.head{padding:9px 11px;gap:11px}.logo{font-size:24px}.search{width:auto;flex:1}.search input{height:37px;font-size:13px}.search-btn{width:42px}.wrap{padding:12px 10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:9px;row-gap:14px}.post h3{font-size:12px}.watch-title{font-size:18px}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.watch-layout{gap:12px}}
+
+.age-gate{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 50% 20%,#28202b,#08070a 65%);display:grid;place-items:center;padding:20px}
+.age-gate[hidden]{display:none}
+.age-card{width:min(440px,100%);background:#17131b;border:1px solid #4a3447;border-radius:20px;padding:30px 25px;text-align:center;box-shadow:0 25px 90px #000b;color:#fff}
+.age-logo{font-size:30px;font-weight:950;letter-spacing:-1.5px;margin-bottom:10px}.age-logo b{color:#ef5b9b}
+.age-pill{display:inline-block;border:1px solid #8e496e;color:#ff9bc3;border-radius:30px;padding:5px 12px;font-size:11px;font-weight:800;letter-spacing:1px}
+.age-card h2{font-size:25px;margin:17px 0 8px}.age-card p{font-size:13px;line-height:1.65;color:#c9bdcb}
+.age-actions{display:grid;gap:9px;margin-top:20px}.age-actions button{border-radius:9px;padding:12px 15px;font-weight:800;cursor:pointer}
+.age-enter{background:linear-gradient(110deg,#f0529b,#a875e8);color:white;border:0}.age-exit{background:#ffffff08;color:#ddd;border:1px solid #ffffff22}
+.age-fine{font-size:10px!important;color:#96899a!important;margin-top:16px}
+.load-state{grid-column:1/-1;padding:30px 14px;text-align:center;color:#777;border:1px dashed #ddd;border-radius:8px}
+.load-state.error{color:#a33;border-color:#e7b5b5;background:#fff8f8}
+.search-btn{font-size:0}.search-btn:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid #fff;border-radius:50%;transform:translate(-2px,-1px)}
+.search-btn:after{content:"";display:inline-block;width:7px;height:2px;background:#fff;transform:rotate(45deg) translate(-6px,5px)}
+
+/* MYDESI69 CLEAN LIGHT THEME */
+:root{
+ --bg:#d5d7db;--surface:#e4e5e8;--surface-2:#c9cbd0;--line:#bfc2c8;
+ --text:#292b30;--muted:#555a63;--accent:#c83e5b;--accent-2:#cf7652;
+ --shadow:0 5px 16px rgba(25,28,35,.13)
+}
+html{background:#d5d7db;color-scheme:light}
+body{background:#d5d7db;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.top{background:rgba(222,224,228,.97);border-bottom:1px solid #dfe1e5;backdrop-filter:blur(12px);box-shadow:0 3px 14px rgba(20,20,30,.05)}
+.head{max-width:1320px;padding:13px 20px}
+.logo{font-size:29px;color:#202124;letter-spacing:-1.4px;text-shadow:none}
+.logo b{background:none;color:#e34b67;-webkit-text-fill-color:#e34b67}
+.search{max-width:570px}
+.search input{height:43px;background:#d0d2d7;border:1px solid #d2d4d9;color:#222;border-radius:10px 0 0 10px;padding:10px 15px}
+.search input::placeholder{color:#85858f}
+.search input:focus{border-color:#e34b67;box-shadow:0 0 0 3px #e34b6718}
+.search-btn{width:52px;border:1px solid #e34b67;background:#e34b67;border-radius:0 10px 10px 0;box-shadow:none}
+.wrap{max-width:1320px;padding:22px 20px}
+.grid{column-gap:18px;row-gap:25px}
+.post{background:#e1e2e5;border:1px solid #bfc2c8;border-radius:12px;padding:7px;box-shadow:0 3px 12px rgba(20,20,30,.045);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.post:hover{transform:translateY(-2px);border-color:#efb0bd;box-shadow:var(--shadow)}
+.thumb{border-radius:8px;background:#f0f0f2}
+.thumb img{transition:transform .3s ease}
+.post:hover .thumb img{transform:scale(1.025)}
+.thumb .fallback{border-radius:8px;background:linear-gradient(135deg,#f1e9ec,#f7e9ee);color:#8a5262}
+.duration{background:#171717eF;border:0;border-radius:4px;padding:3px 6px;font-weight:700}
+.post-body{padding:10px 3px 4px}
+.post h3{font-size:13px;line-height:1.45;color:#202124;font-weight:650;margin-bottom:6px}
+.meta{color:#777}.post-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.post-views{font-size:11px;color:#777;white-space:nowrap}.category-link{color:#c73554;font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}.category-link:hover{color:#96233c}
+.pager{margin:32px 0 18px;gap:8px}
+.btn{background:#e1e2e5;border:1px solid #bfc2c8;color:#333;border-radius:8px;padding:8px 13px}
+.btn:hover{border-color:#e34b67;color:#c52f50}
+.btn.active,.btn.primary{background:#e34b67;border-color:#e34b67;color:#fff}
+.category-nav a{background:#dfe1e5;border-color:#bfc2c8;color:#343840}
+.category-nav a.active{background:#e34b67;border-color:#e34b67;color:#fff}
+.tag{border:1px solid #f1c5cf;border-radius:20px;background:#fff5f7;color:#b52f50}
+.card-tags .tag{font-size:10px;padding:2px 6px}
+.ad-slot{color:#777}
+.watch-layout{gap:24px}
+.player{border:1px solid #e5e5e9;border-radius:12px;box-shadow:0 8px 24px rgba(20,20,30,.09)}
+.watch-title{color:#202124;font-size:23px;font-weight:750}
+.watch-meta{color:#777}
+.description{color:#555}
+.related h2{color:#202124}
+.report{background:#dfe1e5;border:1px solid #bfc2c8;border-radius:10px;color:#333}
+.report select,.report textarea{background:#fff;color:#222;border:1px solid #ddd;border-radius:7px}
+.footer{border-top:1px solid #bfc2c8;color:#555;background:#c9cbd0;margin-top:36px;padding:24px 12px}
+.footer-btn{background:#fff;border-color:#dedee4;color:#444;border-radius:8px}
+.footer-btn:hover{border-color:#e34b67;color:#c52f50}
+.modal{background:rgba(20,20,25,.48);backdrop-filter:blur(5px)}
+.modal-card{background:#e1e2e5;color:#222;border:1px solid #e5e5e9;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.18)}
+.modal-card p{color:#555}.modal-close{color:#555}
+.empty,.load-state{background:#d0d2d7;color:#626873;border-color:#d7d9df;border-radius:12px}
+.load-state.error{background:#fff7f7;color:#963c3c;border-color:#edcaca}
+.age-gate{background:rgba(255,255,255,.96);backdrop-filter:blur(8px)}
+.age-card{background:#fff;border:1px solid #f0d5dc;border-radius:18px;box-shadow:0 20px 60px rgba(40,20,30,.16);color:#222}
+.age-logo{color:#222}.age-logo b{background:none;color:#e34b67;-webkit-text-fill-color:#e34b67}
+.age-pill{border-color:#efb8c5;color:#c52f50;background:#fff5f7}
+.age-card h2{color:#222}.age-card p{color:#62626b}
+.age-enter{background:linear-gradient(110deg,#e34b67,#ed7890);color:#fff;border:0;box-shadow:0 7px 18px #e34b6728}
+.age-exit{background:#fff;color:#555;border:1px solid #ddd}
+.age-fine{color:#777!important}
+@media(max-width:900px){.wrap{padding:18px 15px}.grid{column-gap:13px;row-gap:18px}}
+@media(max-width:620px){
+ .head{padding:11px 12px}.logo{font-size:25px}.wrap{padding:14px 10px}
+ .grid{column-gap:9px;row-gap:14px}.post{padding:5px;border-radius:10px}
+ .thumb,.thumb .fallback{border-radius:7px}.post-body{padding:8px 2px 3px}
+ .post h3{font-size:12px}.watch-title{font-size:19px}
+ .search input{height:39px}.search-btn{height:39px;width:44px}
+}
+/* Mobile-first fit and safe ad sizing */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img,iframe,video{max-width:100%}
+.ad-slot{width:100%;padding:6px 0;margin:12px auto;overflow:hidden}
+.ad-slot iframe{max-width:100%!important}
+@media(max-width:620px){
+ .head{width:100%;min-width:0;gap:8px;padding:10px 9px}
+ .logo{font-size:22px;letter-spacing:-1px}
+ .search{min-width:0;flex:1}
+ .search input{min-width:0;width:100%;padding:8px 9px;font-size:12px}
+ .search-btn{flex:0 0 40px;width:40px}
+ .wrap{width:100%;padding:12px 8px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}
+ .post{min-width:0;padding:4px;border-radius:9px}
+ .thumb{width:100%;aspect-ratio:16/9}
+ .post h3{font-size:12px;overflow-wrap:anywhere}
+ .meta,.post-views{font-size:10px}
+ .watch-layout{display:block;width:100%}
+ .watch-main,.player{width:100%;min-width:0}
+ .player{aspect-ratio:16/9;border-radius:8px}
+ .watch-title{font-size:17px;overflow-wrap:anywhere}
+ .related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .side-ads{width:100%;display:grid;grid-template-columns:1fr;justify-items:center}
+ .pager{gap:5px;margin:20px 0 12px}
+ .pager .btn{padding:7px 9px;min-width:34px}
+ .age-gate{padding:14px}
+ .age-card{width:100%;max-width:390px;padding:24px 18px;border-radius:16px}
+ .age-card h2{font-size:22px}
+ .age-card p{font-size:12px}
+ .footer-links{gap:6px}
+ .footer-btn{padding:7px 9px;font-size:11px}
+}
+@media(max-width:360px){.logo{font-size:20px}.grid{gap:10px 6px}.post h3{font-size:11px}.search input{font-size:11px}}
+
+.grid-ad{grid-column:1/-1;min-height:76px;background:#c9cbd0;border:1px solid #b8bbc2;border-radius:8px;margin:5px 0}.side-ads .ad-slot{background:#c9cbd0;border:1px solid #b8bbc2;border-radius:8px;padding:8px}
+
+/* MYDESI69 DEEP CHARCOAL THEME */
+:root{--bg:#202226;--surface:#2b2e34;--surface-2:#343840;--line:#454a54;--text:#eceef2;--muted:#aeb4bf;--accent:#e34b67;--accent-2:#d78a68;--shadow:0 7px 20px rgba(0,0,0,.28)}
+html,body{background:#202226;color:#eceef2;color-scheme:dark}
+.top{background:rgba(36,39,45,.97);border-bottom:1px solid #414650;box-shadow:0 4px 18px rgba(0,0,0,.24)}
+.logo{color:#f4f5f7}.search input{background:#30343b;border-color:#505661;color:#f2f3f5}.search input::placeholder{color:#a4aab5}
+.wrap{color:#eceef2}.post{background:#2b2e34;border-color:#454a54;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.post h3,.watch-title,.related h2{color:#f1f2f5}.meta,.watch-meta{color:#b1b7c2}.category-nav a{background:#30343b;border-color:#505661;color:#e3e6eb}.category-nav a.active{background:#e34b67;border-color:#e34b67;color:#fff}
+.tag{background:#3a3038;border-color:#66505d;color:#f0cbd8}.btn,.footer-btn{background:#343840;border-color:#515762;color:#eceef2}.description{color:#c2c7d0}.report{background:#2b2e34;border-color:#454a54;color:#eceef2}.report select,.report textarea{background:#202328;border-color:#555c67;color:#eceef2}.footer{border-color:#454a54;color:#aeb4bf}.ad-slot{background:#25282e;border:1px solid #3c414a;border-radius:9px;min-height:82px;padding:10px}.ad-label{color:#b6bdc8}
+.search-ad{max-width:1320px;margin:0 auto;padding:6px 20px 0}.search-ad .ad-slot{margin:4px auto 8px}
+.grid-ad{grid-column:1/-1;min-height:88px}.watch-ad-inline{margin:12px 0;min-height:88px}
+.age-gate{background:radial-gradient(circle at 50% 20%,#34303a,#111216 70%)}
+.age-card{background:#24232a;border-color:#514858}
+@media(max-width:620px){.search-ad{padding:4px 10px 0}.ad-slot{min-height:76px}.grid-ad{min-height:78px}}
+
+
+/* Premium midnight theme refresh */
+:root{--bg:#11151d;--line:#2a3444;--text:#edf3fb;--muted:#9eacbf;--accent:#ff5577;--accent-2:#39c6c8;--surface:#1b2330;--surface-2:#222d3c;--shadow:0 12px 32px rgba(0,0,0,.38)}
+html,body{background:radial-gradient(ellipse at 15% -10%,#25364a 0,transparent 38%),radial-gradient(ellipse at 100% 0%,#33243b 0,transparent 34%),#11151d!important;color:var(--text)!important;color-scheme:dark}
+.top{background:rgba(17,22,31,.96)!important;border-bottom:1px solid #303b4d!important;backdrop-filter:blur(14px);box-shadow:0 8px 28px rgba(0,0,0,.32)!important}
+.logo{color:#f4f7fc!important}.logo b{color:#ff6685!important}.search input{background:#202a39!important;border:1px solid #3a4960!important;color:#f4f7fc!important}.search input:focus{border-color:#42c5c8!important;box-shadow:0 0 0 3px rgba(57,198,200,.13)}.search-btn{background:linear-gradient(135deg,#ff5577,#b84d91)!important;border-color:#d65382!important}
+.wrap{color:#edf3fb!important}.post{background:linear-gradient(160deg,#202b3a,#19222e)!important;border:1px solid #344257!important;border-radius:12px!important;box-shadow:0 8px 22px rgba(0,0,0,.24)!important;transition:transform .18s,border-color .18s}.post:hover{transform:translateY(-3px);border-color:#4e8190!important}.thumb{background:#263244!important}.post-body{padding:9px 10px 12px!important}.post h3,.watch-title,.related h2{color:#f3f6fc!important}.meta,.watch-meta{color:#aebbd0!important}.category-nav a{background:#202c3b!important;border:1px solid #3a4b62!important;color:#e8f1fb!important;border-radius:20px!important}.category-nav a.active,.category-nav a:hover{background:linear-gradient(135deg,#ff5577,#b84d91)!important;border-color:transparent!important;color:white!important}.tag{background:#253b45!important;border:1px solid #37616a!important;color:#9ce4e0!important;border-radius:20px!important}.btn,.footer-btn{background:#263448!important;border:1px solid #40536d!important;color:#eaf2fb!important;border-radius:8px!important}.btn:hover,.footer-btn:hover{border-color:#4cc6c5!important;background:#30445a!important}.description{color:#c2cede!important}.report{background:#1b2635!important;border:1px solid #36475d!important;color:#eaf2fb!important}.report select,.report textarea{background:#111a27!important;border:1px solid #40516a!important;color:#f2f6fb!important}.footer{border-color:#303c4f!important;color:#9eacbf!important}.ad-slot{background:linear-gradient(135deg,#1b2635,#202b3a)!important;border:1px dashed #52647c!important;border-radius:12px!important;min-height:90px;padding:10px!important;box-shadow:inset 0 1px rgba(255,255,255,.025)}.ad-label{color:#9eacc0!important;font-size:10px!important;letter-spacing:.12em;text-transform:uppercase}.search-ad{max-width:1320px;margin:0 auto;padding:8px 20px 0}.search-ad .ad-slot{margin:5px auto 10px}.grid-ad{grid-column:1/-1;min-height:90px}.watch-ad-inline{margin:14px 0}.player{border:1px solid #34445a;border-radius:12px;overflow:hidden;background:#080b11;box-shadow:0 14px 34px rgba(0,0,0,.35)}.age-gate{background:radial-gradient(circle at 50% 15%,#344b64,#11151d 72%)!important}.age-card{background:linear-gradient(145deg,#202d3d,#18212d)!important;border:1px solid #52627a!important;box-shadow:0 22px 60px rgba(0,0,0,.5)!important}.age-pill{background:#3b293d!important;color:#ffb3c4!important}
+@media(max-width:620px){.search-ad{padding:5px 10px 0}.ad-slot{min-height:78px!important}.post{border-radius:9px!important}.post-body{padding:7px!important}}
+
+
+/* MyDesi69 premium dark refresh */
+:root{--bg:#10131b;--line:#2c3444;--text:#edf1f8;--muted:#9aa6b8;--accent:#f05a83;color-scheme:dark}
+html,body{background:#10131b!important;color:#edf1f8!important}
+body{background:radial-gradient(ellipse at 50% -15%,#263044 0,#151b28 38%,#0e1118 78%)!important;min-height:100vh}
+.top{background:rgba(18,23,33,.96)!important;border-bottom:1px solid #30394b!important;box-shadow:0 8px 26px rgba(0,0,0,.28);backdrop-filter:blur(14px)}
+.head,.wrap{max-width:1240px}
+.logo{color:#f5f7fc!important}.logo b{color:#f05a83!important}
+.search input{background:#202838!important;border:1px solid #3a465c!important;color:#f4f6fb!important;border-radius:10px 0 0 10px!important}
+.search input::placeholder{color:#9aa7ba}.search-btn{background:linear-gradient(135deg,#ed4e7c,#b63d79)!important;border:1px solid #d94c7a!important;border-radius:0 10px 10px 0!important}
+.wrap{padding-top:20px;padding-bottom:32px}
+.post{background:#1a2230!important;border:1px solid #2c374a!important;border-radius:13px!important;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.18);transition:transform .18s,border-color .18s,box-shadow .18s}
+.post:hover{transform:translateY(-3px);border-color:#596984!important;box-shadow:0 14px 30px rgba(0,0,0,.32)}
+.thumb{background:#090d14!important}.thumb img{background:#141c29!important}
+.post-body{padding:11px 12px 13px!important}.post h3{color:#f1f4fa!important;font-size:14px!important;line-height:1.4!important}
+.meta,.post-views{color:#9eabc0!important}.category-nav a{background:#202a3b!important;border:1px solid #3a465b!important;color:#dce5f3!important;border-radius:20px!important}.category-nav a.active{background:#e64f7d!important;border-color:#e64f7d!important;color:#fff!important}
+.tag,.card-tags .tag{background:#302538!important;border:1px solid #68445e!important;color:#f3b8d0!important}
+.btn,.footer-btn{background:#263246!important;border:1px solid #45536a!important;color:#f0f4fa!important;border-radius:9px!important}.btn.active,.btn.primary{background:#df4d79!important;border-color:#df4d79!important;color:#fff!important}
+.pager button{background:#202a3a!important;color:#e9eff8!important;border:1px solid #3a465a!important}
+.watch-title{color:#f5f7fb!important}.watch-meta,.description{color:#bdc8d8!important}.watch-layout{gap:22px}
+.related h2{color:#f1f4fa!important}.side-ads{min-width:0}
+.ad-slot{background:linear-gradient(145deg,#1b2637,#202a3b)!important;border:1px dashed #53627a!important;border-radius:12px!important;box-shadow:0 8px 24px rgba(0,0,0,.2);min-height:90px!important;padding:10px!important}
+.ad-label{color:#aab7ca!important}
+.empty{color:#aeb9ca!important;background:#1a2230;border:1px solid #2d394c;border-radius:12px}
+.report{background:#1a2332!important;border:1px solid #344258!important;color:#e9eef7!important;border-radius:12px!important}.report select,.report textarea{background:#101722!important;color:#eef2f8!important;border:1px solid #3c4a60!important}
+.footer{color:#9ca9bc!important;border-color:#2c3748!important}
+.age-gate{background:radial-gradient(circle at 50% 12%,#49304b,#171b29 55%,#0d1018)!important}.age-card{background:linear-gradient(145deg,#252d40,#171e2c)!important;border:1px solid #5a526b!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important;border-radius:20px!important}.age-pill{background:#472b42!important;color:#ffc0d5!important}.age-enter{background:linear-gradient(135deg,#ee527f,#b33d79)!important;border:0!important;border-radius:10px!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.watch-layout{grid-template-columns:minmax(0,1fr)!important}.side-ads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.side-ads .ad-slot{margin:6px 0!important}}
+@media(max-width:620px){.head{gap:10px;padding:10px}.logo{font-size:23px}.wrap{padding:12px 10px}.post-body{padding:9px!important}.post h3{font-size:12px!important}.search input{height:38px}.ad-slot{min-height:78px!important;margin:10px auto!important}.watch-layout{gap:10px}.player{border-radius:9px}}
+
+
+/* MyDesi69 premium editorial dark UI — deliberately no hero banner */
+:root{--bg:#0b0f18;--line:#2b3a50;--text:#f2f5fb;--muted:#a6b3c6;--accent:#e95b88;--surface:#151d2b;--surface2:#1b2638;--shadow:0 14px 34px rgba(0,0,0,.34)}
+html,body{background:radial-gradient(ellipse at 12% 0%,#1b2b43 0,transparent 34%),radial-gradient(ellipse at 95% 12%,#352238 0,transparent 27%),#0b0f18!important;color:var(--text)!important;color-scheme:dark}
+body{min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.top{background:rgba(13,18,28,.95)!important;border-bottom:1px solid #2b3a50!important;backdrop-filter:blur(18px);box-shadow:0 8px 28px #0005!important}
+.head,.wrap{max-width:1360px}.head{padding:15px 22px}.logo{font-size:29px;color:#f5f7fc!important}.logo b{color:#f06b98!important}
+.search input{height:46px;background:#172235!important;border:1px solid #34445e!important;color:#f5f7fb!important;border-radius:12px 0 0 12px!important}.search input::placeholder{color:#98a8bd}.search-btn{background:linear-gradient(135deg,#e85c88,#9d5cba)!important;border-color:#d75a8b!important;border-radius:0 12px 12px 0!important}
+.wrap{padding:22px 22px 38px}.category-nav{padding:13px 0 20px;gap:9px}.category-nav a{background:#172235!important;border:1px solid #34445d!important;color:#dce6f4!important;padding:8px 13px;border-radius:999px;font-weight:650}.category-nav a.active,.category-nav a:hover{background:linear-gradient(135deg,#e85c88,#a75db8)!important;border-color:transparent!important;color:#fff!important}
+.grid{gap:22px 18px}.post{background:linear-gradient(155deg,#1a2638,#131c2b)!important;border:1px solid #2e3e55!important;border-radius:15px!important;padding:7px!important;box-shadow:0 10px 25px #0004!important;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}.post:hover{transform:translateY(-4px);border-color:#5b6d89!important;box-shadow:0 17px 34px #0007!important}
+.thumb{border-radius:10px!important;background:#090e17!important}.post-body{padding:12px 10px 13px!important}.post h3{font-size:14px!important;line-height:1.45!important;color:#f4f6fb!important;margin-bottom:9px!important}
+.video-categories{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 9px}.category-chip{display:inline-flex;align-items:center;max-width:100%;padding:5px 9px;border-radius:999px;background:linear-gradient(135deg,#33263a,#252b3e);border:1px solid #65445e;color:#f4bfd4!important;font-size:11px;font-weight:650;line-height:1.25;overflow-wrap:anywhere}.category-chip:hover{background:linear-gradient(135deg,#e85c88,#9d5cba);color:white!important;border-color:transparent}.category-missing{color:#9ba8bb;font-size:11px;font-style:italic}.post-meta{display:flex;justify-content:flex-end}.meta,.post-views,.watch-meta{color:#a9b7ca!important}.card-tags{margin-top:8px!important;gap:5px!important}.tag{background:#1c3440!important;border:1px solid #315b65!important;color:#a9e4df!important;border-radius:8px!important;font-size:10px!important;overflow-wrap:anywhere}
+.btn,.footer-btn{background:#1b293d!important;border:1px solid #40536d!important;color:#eef3fa!important;border-radius:10px!important}.btn.active,.btn.primary{background:linear-gradient(135deg,#e85c88,#9d5cba)!important;border-color:transparent!important}.pager{gap:8px}.empty,.load-state{background:#151f2e!important;border:1px solid #2d3e55!important;color:#aab8ca!important;border-radius:14px!important}
+.watch-layout{grid-template-columns:minmax(0,1fr) 190px;gap:22px}.player{border:1px solid #3a4a62!important;border-radius:15px!important;box-shadow:0 18px 42px #0008!important}.watch-title{font-size:25px!important;color:#f5f7fb!important}.watch-taxonomy{padding:14px 16px;margin:14px 0;background:#151f2e;border:1px solid #2e4058;border-radius:14px}.watch-taxonomy h3{margin:7px 0 4px;color:#aab8ca;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.watch-taxonomy h3:not(:first-child){margin-top:14px}.description{color:#c3cede!important}.related h2{font-size:19px!important;color:#f4f6fb!important}.ad-slot{background:linear-gradient(135deg,#172235,#1b2638)!important;border:1px dashed #536781!important;border-radius:13px!important;min-height:100px!important;padding:12px!important;box-shadow:0 8px 24px #0003!important}.ad-label{color:#9fb0c7!important}.search-ad{max-width:1360px;padding:8px 22px 0}.search-ad .ad-slot{margin:5px auto 9px}.grid-ad{grid-column:1/-1;min-height:100px!important}.watch-ad-inline{margin:15px 0!important}.side-ads{gap:15px}.footer{border-color:#29374b!important;color:#98a8bd!important}
+.age-gate{background:radial-gradient(circle at 50% 12%,#382d4a,#111724 58%,#090d15)!important}.age-card{background:linear-gradient(145deg,#202d42,#151d2b)!important;border:1px solid #52627a!important;border-radius:22px!important}.age-enter{background:linear-gradient(120deg,#e85c88,#a45cba)!important}
+@media(max-width:800px){.watch-layout{grid-template-columns:1fr!important}.side-ads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.side-ads .ad-slot{margin:5px 0!important}}
+@media(max-width:620px){.head{padding:10px 11px}.logo{font-size:23px}.wrap{padding:12px 10px 28px}.grid{gap:13px 9px!important}.post{padding:5px!important;border-radius:11px!important}.post-body{padding:8px 7px 9px!important}.post h3{font-size:12px!important}.category-chip{font-size:9px;padding:4px 7px}.category-nav{padding:9px 0 14px}.watch-title{font-size:19px!important}.watch-taxonomy{padding:11px;margin:10px 0}.ad-slot{min-height:82px!important;margin:9px auto!important}.search-ad{padding:4px 10px 0}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+window.MD69_SUPABASE_URL="https://zlzgylsdezyhmdudgxiw.supabase.co";
+window.MD69_SUPABASE_KEY="sb_publishable_OIDiAVRCGdNQBFUJdQVR6w_AA8lh_mg";
+window.md69Supabase=window.supabase.createClient(window.MD69_SUPABASE_URL,window.MD69_SUPABASE_KEY);
+</script>
+
+<style id="md69-home-redesign">
+/* MyDesi69 homepage redesign — keeps existing HTML, Supabase and JS intact */
+:root{--md-bg:#0b0f18;--md-panel:#151f2e;--md-panel2:#1b293d;--md-line:#2d3d54;--md-text:#f3f6fc;--md-muted:#a6b4c8;--md-pink:#e85c88;--md-purple:#9d5cba}
+html,body{background:radial-gradient(ellipse at 12% 0%,#1b2b43 0,transparent 34%),radial-gradient(ellipse at 95% 12%,#352238 0,transparent 27%),var(--md-bg)!important;color:var(--md-text)!important;color-scheme:dark}
+body{min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.top{background:rgba(13,18,28,.96)!important;border-bottom:1px solid var(--md-line)!important;backdrop-filter:blur(18px);box-shadow:0 8px 28px #0005!important}
+.head,.wrap{max-width:1360px!important}.head{padding:15px 22px!important;gap:16px}
+.logo{font-size:29px!important;color:#f5f7fc!important}.logo b{color:#f06b98!important}
+.search{max-width:570px}.search input{height:46px!important;background:#172235!important;border:1px solid #34445e!important;color:#f5f7fb!important;border-radius:12px 0 0 12px!important}.search input::placeholder{color:#98a8bd}.search-btn{background:linear-gradient(135deg,var(--md-pink),var(--md-purple))!important;border-color:transparent!important;border-radius:0 12px 12px 0!important}
+.wrap{padding:22px 22px 38px!important}
+#homeView{min-width:0}.category-nav{display:flex!important;gap:9px!important;overflow-x:auto!important;overscroll-behavior-x:contain;scrollbar-width:none;padding:13px 2px 20px!important;scroll-snap-type:x proximity}.category-nav::-webkit-scrollbar{display:none}
+.category-nav a{flex:0 0 auto;white-space:nowrap;background:#172235!important;border:1px solid #34445d!important;color:#dce6f4!important;padding:9px 15px!important;border-radius:999px!important;font-size:12px!important;font-weight:750!important;scroll-snap-align:start;transition:transform .18s,background .18s,border-color .18s}
+.category-nav a.active,.category-nav a:hover{background:linear-gradient(135deg,var(--md-pink),var(--md-purple))!important;border-color:transparent!important;color:#fff!important;transform:translateY(-2px)}
+.grid{gap:22px 18px!important}.post{background:linear-gradient(155deg,#1a2638,#131c2b)!important;border:1px solid #2e3e55!important;border-radius:15px!important;padding:7px!important;box-shadow:0 10px 25px #0004!important;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}.post:hover{transform:translateY(-4px);border-color:#5b6d89!important;box-shadow:0 17px 34px #0007!important}
+.thumb{border-radius:10px!important;background:#090e17!important}.thumb img{background:#141c29!important;transition:transform .3s}.post:hover .thumb img{transform:scale(1.035)}
+.post-body{padding:12px 10px 13px!important}.post h3{font-size:14px!important;line-height:1.45!important;color:#f4f6fb!important;margin-bottom:9px!important}.meta,.post-views,.watch-meta{color:var(--md-muted)!important}
+.tag,.card-tags .tag{background:#1c3440!important;border:1px solid #315b65!important;color:#a9e4df!important;border-radius:8px!important}
+.btn,.footer-btn{background:#1b293d!important;border:1px solid #40536d!important;color:#eef3fa!important;border-radius:10px!important}.btn.active,.btn.primary{background:linear-gradient(135deg,var(--md-pink),var(--md-purple))!important;border-color:transparent!important}.pager{gap:8px!important}
+.empty,.load-state{background:#151f2e!important;border:1px solid #2d3e55!important;color:#aab8ca!important;border-radius:14px!important}
+.watch-layout{grid-template-columns:minmax(0,1fr) 190px!important;gap:22px!important}.player{border:1px solid #3a4a62!important;border-radius:15px!important;box-shadow:0 18px 42px #0008!important}.watch-title{font-size:25px!important;color:#f5f7fb!important}.description{color:#c3cede!important}.related h2{color:#f4f6fb!important}
+.ad-slot{background:linear-gradient(135deg,#172235,#1b2638)!important;border:1px dashed #536781!important;border-radius:13px!important;min-height:90px!important;padding:10px!important;box-shadow:0 8px 24px #0003!important}.ad-label{color:#9fb0c7!important}
+.footer{border-color:#29374b!important;color:#98a8bd!important}.report{background:#151f2e!important;border:1px solid #344258!important;color:#e9eef7!important}.report select,.report textarea{background:#101722!important;color:#eef2f8!important;border:1px solid #3c4a60!important}
+.age-gate{background:radial-gradient(circle at 50% 12%,#382d4a,#111724 58%,#090d15)!important}.age-card{background:linear-gradient(145deg,#202d42,#151d2b)!important;border:1px solid #52627a!important;border-radius:22px!important}.age-enter{background:linear-gradient(120deg,var(--md-pink),var(--md-purple))!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px 9px!important}.watch-layout{grid-template-columns:1fr!important}.side-ads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.side-ads .ad-slot{margin:5px 0!important}}
+@media(max-width:620px){.head{padding:10px 11px!important;gap:10px}.logo{font-size:23px!important}.wrap{padding:12px 10px 28px!important}.post{padding:5px!important;border-radius:11px!important}.post-body{padding:8px 7px 9px!important}.post h3{font-size:12px!important}.category-nav{padding:9px 0 14px!important}.category-nav a{padding:8px 13px!important;font-size:11px!important}.watch-title{font-size:19px!important}.ad-slot{min-height:78px!important;margin:9px auto!important}.search input{height:38px!important}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style>
+
+</head><body>
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+  <div class="age-card">
+    <div class="age-logo">Mydesi<b>69</b></div>
+    <span class="age-pill">AGE-RESTRICTED · 18+</span>
+    <h2 id="ageTitle">Adults only</h2>
+    <p>This website is intended only for adults aged 18 or older. By continuing, you confirm that you are at least 18 and that accessing this website is lawful where you live.</p>
+    <div class="age-actions">
+      <button class="age-enter" id="ageEnter">I am 18+ · Continue</button>
+      <button class="age-exit" id="ageExit">Exit website</button>
+    </div>
+    <p class="age-fine">This confirmation is not a substitute for any legally required age-assurance process. Only lawful content featuring verified adults, informed consent and distribution rights is permitted.</p>
+  </div>
+</div>
+<header class="top"><div class="head"><a class="logo" href="./" aria-label="Mydesi69 home">Mydesi<b>69</b></a><form class="search" id="searchForm"><input id="search" placeholder="Search videos…" aria-label="Search videos"><button class="search-btn" type="submit" aria-label="Search">⌕</button></form></div></header>
+<div class="search-ad"><div id="adSearch" class="ad-slot" aria-label="Advertisement near search"></div></div>
+<div class="wrap" id="app">
+<section id="homeView"><div id="adTop" class="ad-slot" aria-label="Advertisement"></div><nav id="categoryNav" class="category-nav" aria-label="Video categories"></nav><div class="grid" id="grid" aria-live="polite"></div><div id="adFeed" class="ad-slot" aria-label="Advertisement"></div><div class="pager" id="pager"></div></section>
+<section id="watchView" hidden></section>
+</div>
+<footer class="footer">
+  <div class="footer-links">
+    <button class="footer-btn" data-info="report">Report</button>
+    <button class="footer-btn" data-info="disclaimer">Disclaimer</button>
+    <button class="footer-btn" data-info="privacy">Privacy</button>
+    <button class="footer-btn" data-info="terms">Terms</button>
+    <a class="footer-btn" href="mailto:reports@mydesi69.com">Contact</a>
+  </div>
+  <small>© <span id="year"></span> Mydesi69 · 18+ only</small>
+</footer>
+<div class="modal" id="infoModal" hidden><div class="modal-card"><button class="modal-close" id="closeInfo" aria-label="Close">×</button><h2 id="infoTitle"></h2><div id="infoBody"></div></div></div>
+<script>
+const VIDEO_KEY="md69_premium_videos", OLD_KEY="mydesi69_videos", CAT_KEY="md69_admin_categories";
+const $=s=>document.querySelector(s);
+function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
+function videos(){let a=read(VIDEO_KEY,null);if(!Array.isArray(a))a=read(OLD_KEY,[]);return a.map(v=>({...v,thumb:v.thumbnail||v.thumb||v.thumbnail_url||"",url:v.url||v.video_url||"",published:v.published!==false&&v.status!=="draft",views:Number(v.views||0)}))}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function valid(s){try{return ["http:","https:"].includes(new URL(s).protocol)}catch{return false}}
+function direct(s){return /\.(mp4|webm|ogg)(\?|#|$)/i.test(s)}
+function likes(){return read("md69_local_likes",{})}
+function liked(id){return !!likes()[id]}
+function countLikes(id){return Number(read("md69_like_counts",{})[id]||0)}
+const AD_UNIT_468={key:"b3523b5f92c5c7cc5cd275f2702c3dbb",src:"https://carwheelcn.com/22/b3523b5f92c5c7cc5cd275f2702c3dbb",width:468,height:60};
+function ad(container,unit){
+  const el=$(container);if(!el||el.dataset.loaded==="1")return;
+  el.dataset.loaded="1";el.innerHTML="";
+  const label=document.createElement("div");label.className="ad-label";label.textContent="Advertisement";
+  const frame=document.createElement("iframe");frame.title="Advertisement";frame.loading="lazy";frame.referrerPolicy="strict-origin-when-cross-origin";
+  frame.width=String(unit.width);frame.height=String(unit.height);
+  frame.style.cssText=`display:block;border:0;width:min(${unit.width}px,100%);height:${unit.height}px;max-width:100%;overflow:hidden;background:transparent`;
+  const doc=`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent;width:100%;height:100%}</style></head><body><script>var atOptions={key:'${unit.key}',format:'iframe',height:${unit.height},width:${unit.width},params:{}};<\/script><script data-cfasync="false" src="${unit.src}"><\/script>
+</body></html>`;
+  frame.srcdoc=doc;el.append(label,frame);
+}
+function adSlots(){
+  // Load only the existing publisher unit; never duplicate the popunder scripts.
+  ad("#adSearch",AD_UNIT_468);
+  const watchMode=new URLSearchParams(location.search).has("watch");
+  if(!watchMode){
+    ad("#adTop",AD_UNIT_468); ad("#adFeed",AD_UNIT_468);
+    document.querySelectorAll(".grid-ad").forEach(el=>ad("#"+el.id,AD_UNIT_468));
+  }else{
+    ["#watchTopAd","#watchPlayerAd","#watchBannerAd","#watchRelatedTopAd","#watchSideAd1","#watchSideAd2"].forEach(sel=>ad(sel,AD_UNIT_468));
+  }
+}
+function providerId(raw){
+  try{
+    const u=new URL(raw),h=u.hostname.toLowerCase();
+    if(/streamtape\.com$|streamta\.site$/.test(h)){
+      const m=u.pathname.match(/\/(?:v|e|d)\/([^/?]+)/i)||u.pathname.match(/\/([^/?]+)\/?$/);
+      return m?m[1]:"";
+    }
+  }catch{}
+  return "";
+}
+const DEFAULT_POSTER_COUNT=20;
+function posterIndex(v){
+  const key=String(v.id||v.slug||v.url||v.title||"video");
+  let h=0;for(let i=0;i<key.length;i++)h=((h<<5)-h+key.charCodeAt(i))|0;
+  return (Math.abs(h)%DEFAULT_POSTER_COUNT)+1;
+}
+function defaultPoster(v){return `/default-posters/poster-${String(posterIndex(v)).padStart(2,"0")}.svg`;}
+function posterImg(src,v){
+  const fallback=defaultPoster(v);
+  return `<img src="${esc(src||fallback)}" data-fallback="${esc(fallback)}" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.src=this.dataset.fallback">`;
+}
+function thumbnail(v){
+  const supplied=v.thumb||v.thumbnail||v.thumbnail_url||"";
+  // Streamtape splash URLs often return a blank image or 404. Use the local
+  // poster unless an explicitly supplied custom image is from another host.
+  if(supplied&&valid(supplied)){
+    try{const sh=new URL(supplied).hostname.toLowerCase();
+      if(!/tapecontent\.net$|streamtape\.com$|streamta\.site$/.test(sh))return posterImg(supplied,v);
+    }catch{}
+  }
+  let u;try{u=new URL(v.url)}catch{return posterImg("",v)}
+  const host=u.hostname.toLowerCase();
+  if(/youtube\.com$|youtu\.be$/.test(host)){
+    const id=host.includes("youtu.be")?u.pathname.slice(1):u.searchParams.get("v");
+    if(id)return posterImg(`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`,v);
+  }
+  // Streamtape: show a guaranteed local default poster, not its unreliable splash.
+  if(providerId(v.url))return posterImg("",v);
+  return posterImg("",v);
+}
+function parseVideoTags(value){
+  let raw=value;
+  if(typeof raw==="string"){
+    const text=raw.trim();
+    if((text.startsWith("[")&&text.endsWith("]"))||(text.startsWith("{")&&text.endsWith("}"))){
+      try{raw=JSON.parse(text)}catch{raw=text.split(/[;,|]/)}
+    }else raw=text.split(/[;,|]/);
+  }
+  if(!Array.isArray(raw))raw=raw&&typeof raw==="object"?Object.values(raw):[];
+  return [...new Set(raw.map(t=>{
+    if(t&&typeof t==="object")t=t.name||t.label||t.tag||"";
+    return String(t||"").trim().replace(/^#+/,"");
+  }).filter(Boolean))].slice(0,12);
+}
+function cleanTags(v){return parseVideoTags(v?.tags)}
+function cleanKeywords(v){return parseVideoTags(v?.keywords??v?.keyword??v?.seo_keywords)}
+// Display only categories already stored on this exact video record. Never infer or invent.
+function videoCategories(v){
+  // Exact category data from this video record only; never infer or invent categories.
+  let raw=v?.categories??v?.category_names??v?.category_name??v?.category??v?.categoryName??v?.category_label??"";
+  if(typeof raw==="string"){
+    const value=raw.trim();
+    if((value.startsWith("[")&&value.endsWith("]"))||(value.startsWith("{")&&value.endsWith("}"))){
+      try{raw=JSON.parse(value)}catch{raw=value?value.split(/[|,]/):[]}
+    }else raw=value?value.split(/[|,]/):[];
+  }
+  if(!Array.isArray(raw))raw=raw&&typeof raw==="object"?Object.values(raw):[raw];
+  return [...new Set(raw.map(x=>x&&typeof x==="object"?(x.name??x.label??x.title??x.category_name??""):x).map(x=>String(x??"").trim()).filter(Boolean))];
+}
+function videoCategory(v){return videoCategories(v)[0]||"";}
+function setPageSEO(v){
+  const catalog=videos().filter(item=>item.published);
+  const activeCategory=new URLSearchParams(location.search).get("category")||"";
+  const categories=[...new Set(catalog.map(item=>String(videoCategory(item)||"").trim()).filter(Boolean))];
+  const catalogTags=[...new Set(catalog.flatMap(item=>cleanTags(item)))];
+  const selectedCategory=activeCategory?categories.find(c=>c.toLowerCase()===activeCategory.toLowerCase())||activeCategory:"";
+  const title=v?`${v.title||"Video"} | MyDesi69`:selectedCategory?`${selectedCategory} Videos | MyDesi69`:"MyDesi69 — Discover";
+  const desc=v?String(v.description||`${v.title||"Video"} — ${videoCategory(v)} on MyDesi69.`).replace(/\s+/g," ").slice(0,300):selectedCategory?`Browse ${selectedCategory} videos, posts and related tags on MyDesi69. Adults 18+ only.`:"Discover videos by category and tags on MyDesi69. Adults 18+ only.";
+  const tags=v?cleanTags(v):catalogTags;const videoKeys=v?cleanKeywords(v):[];const keywords=["MyDesi69",...(v?[...videoCategories(v),...tags,...videoKeys]:[...(selectedCategory?[selectedCategory]:categories),...catalogTags])].filter(Boolean).slice(0,40).join(", ");
+  document.title=title;
+  const set=(selector,attr,value)=>{let el=document.querySelector(selector);if(el)el.setAttribute(attr,value);};
+  set('meta[name="description"]',"content",desc);set('meta[name="keywords"]',"content",keywords);
+  set('meta[property="og:title"]',"content",title);set('meta[property="og:description"]',"content",desc);
+  set('meta[property="og:type"]',"content",v?"video.other":"website");set('meta[property="og:url"]',"content",location.href);
+  let canonical=document.querySelector('link[rel="canonical"]');if(!canonical){canonical=document.createElement("link");canonical.rel="canonical";document.head.appendChild(canonical);}canonical.href=v?location.href.split("#")[0]:location.origin+location.pathname;
+  let ld=document.getElementById("md69VideoStructuredData");if(!ld){ld=document.createElement("script");ld.id="md69VideoStructuredData";ld.type="application/ld+json";document.head.appendChild(ld);}
+  if(v){const data={"@context":"https://schema.org","@type":"VideoObject",name:v.title||"Video",description:desc,thumbnailUrl:v.thumb||v.thumbnail||undefined,uploadDate:v.created?new Date(v.created).toISOString():undefined,genre:videoCategories(v).join(", ")||undefined,keywords:[...tags,...videoKeys].join(", ")||undefined,url:location.href,embedUrl:valid(v.url)?v.url:undefined};ld.textContent=JSON.stringify(data);}else{ld.textContent="";}
+}
+function card(v){
+  const d=v.duration||v.duration_text||"",views=Number(v.views||0),cats=videoCategories(v),tags=cleanTags(v),keys=cleanKeywords(v);
+  const categoryHTML=cats.length?`<div class="video-categories" aria-label="Original categories">${cats.map(c=>`<a class="category-chip" href="?category=${encodeURIComponent(c)}" title="Browse ${esc(c)}">${esc(c)}</a>`).join("")}</div>`:`<div class="video-categories category-missing">No category saved for this video</div>`;
+  const tagHTML=tags.length||keys.length?`<div class="card-tags">${[...tags.map(t=>"#"+t),...keys].map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:"";
+  return `<article class="post"><a href="?watch=${encodeURIComponent(v.id)}" class="thumb">${thumbnail(v)}${d?`<span class="duration">${esc(d)}</span>`:""}</a><div class="post-body"><a href="?watch=${encodeURIComponent(v.id)}"><h3>${esc(v.title||"Untitled video")}</h3></a>${categoryHTML}<div class="post-meta"><span class="post-views">&#128065; ${views.toLocaleString()} views</span></div>${tagHTML}</div></article>`;
+}
+function embed(v){let raw=v.url;if(!valid(raw))return `<div class="empty">This video link is not valid.</div>`;if(direct(raw))return `<video src="${esc(raw)}" controls playsinline preload="metadata" poster="${esc(v.thumb||"")}" controlsList="nodownload"></video>`;let u=new URL(raw),h=u.hostname.toLowerCase();if(/streamtape\.com|streamta\.site/.test(h)){let id=(u.pathname.match(/\/(?:v|e)\/([^/]+)/)||[])[1];if(id)return `<iframe src="https://streamta.site/e/${encodeURIComponent(id)}/" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>`}if(/youtu\.be|youtube\.com/.test(h)){let id=h.includes("youtu.be")?u.pathname.slice(1):u.searchParams.get("v");if(id)return `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>`}if(h.includes("vimeo.com")){let id=u.pathname.split("/").filter(Boolean).pop();return `<iframe src="https://player.vimeo.com/video/${encodeURIComponent(id)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`}return `<iframe src="${esc(raw)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`}
+const md69ViewInFlight=new Set();
+async function incrementView(v){
+  if(!v?.id)return;
+  const id=String(v.id);
+  const key="md69_viewed_session_"+id;
+  if(sessionStorage.getItem(key)==="1"||md69ViewInFlight.has(id))return;
+  md69ViewInFlight.add(id);
+  try{
+    if(!window.md69Supabase)throw new Error("Supabase client is not ready");
+    // Atomic database increment; retry once for transient network failures.
+    let result=await window.md69Supabase.rpc("increment_video_view",{p_video_id:id});
+    if(result.error){
+      await new Promise(resolve=>setTimeout(resolve,700));
+      result=await window.md69Supabase.rpc("increment_video_view",{p_video_id:id});
+    }
+    if(result.error)throw result.error;
+    const count=Number(result.data);
+    if(!Number.isFinite(count)||count<1)throw new Error("RPC returned invalid count; check SQL function and published status");
+    const cached=read(VIDEO_KEY,read(OLD_KEY,[]));
+    const row=cached.find(item=>String(item.id)===id);
+    if(row){row.views=count;localStorage.setItem(VIDEO_KEY,JSON.stringify(cached));}
+    v.views=count;
+    sessionStorage.setItem(key,"1"); // only after database confirms success
+    const meta=document.querySelector("#watchView .watch-meta span");
+    if(meta)meta.textContent=count.toLocaleString()+" views";
+    if(document.querySelector("#homeView:not([hidden])"))render();
+  }catch(err){
+    console.error("MyDesi69 view count failed:",err);
+    // Do not mark failed requests as counted; a revisit can retry.
+  }finally{md69ViewInFlight.delete(id);}
+}
+function reportForm(v){return `<form class="report" id="reportForm"><strong>Report this post</strong><select id="reportReason" required><option value="">Choose a reason</option><option>Unauthorized / rights concern</option><option>Consent or privacy concern</option><option>Underage concern</option><option>Broken or misleading link</option><option>Other</option></select><textarea id="reportDetails" rows="2" placeholder="Details (optional)"></textarea><button class="btn" type="submit">Send report</button><small class="meta">Reports open your email app; production server-side moderation requires a backend endpoint.</small></form>`}
+function watch(v){$("#homeView").hidden=true;let w=$("#watchView");w.hidden=false;setPageSEO(v);incrementView(v);let all=videos().filter(x=>x.published&&String(x.id)!==String(v.id)).sort((a,b)=>(b.created||0)-(a.created||0));let currentCats=videoCategories(v).map(c=>c.toLowerCase());let sameCategory=currentCats.length?all.filter(x=>videoCategories(x).some(c=>currentCats.includes(c.toLowerCase()))):[];let rel=[...sameCategory];for(const item of all){if(rel.length>=6)break;if(!rel.some(x=>String(x.id)===String(item.id)))rel.push(item);}w.innerHTML=`<div class="watch-layout"><main class="watch-main"><div id="watchTopAd" class="ad-slot"></div><div class="player" id="player">${embed(v)}</div><div id="watchPlayerAd" class="ad-slot watch-ad-inline"></div><h1 class="watch-title">${esc(v.title)}</h1><div class="watch-meta"><span>${Number(v.views||0).toLocaleString()} views</span>${videoCategories(v).map(c=>`<a class="meta category-link" href="?category=${encodeURIComponent(c)}">${esc(c)}</a>`).join(" · ")}<span>18+</span></div><section class="watch-taxonomy"><h3>Categories</h3><div class="video-categories">${videoCategories(v).map(c=>`<a class="category-chip" href="?category=${encodeURIComponent(c)}">${esc(c)}</a>`).join("")||'<span class="category-missing">No category saved for this video</span>'}</div>${cleanTags(v).length?`<h3>Tags</h3><div class="tagrow">${cleanTags(v).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:""}${cleanKeywords(v).length?`<h3>Keywords</h3><div class="tagrow">${cleanKeywords(v).map(t=>`<span class="tag keyword-chip">${esc(t)}</span>`).join("")}</div>`:""}</section><div class="watch-actions"><button class="btn" id="watchLike">♥ Like · ${countLikes(v.id)}</button><button class="btn" id="watchShare">↗ Share</button><button class="btn" id="copyLink">Copy link</button><button class="btn" id="playerIssue">Video issue?</button></div><p class="description">${esc(v.description||"")}</p><div id="watchBannerAd" class="ad-slot"></div><div id="watchRelatedAd" class="ad-slot watch-ad-inline"></div><div id="watchRelatedTopAd" class="ad-slot watch-ad-inline"></div><section class="related"><h2>Related videos &amp; recently added</h2><div class="related-grid">${rel.map(card).join("")||'<div class="empty">No related posts yet.</div>'}</div></section>${reportForm(v)}</main><aside class="side-ads"><div id="watchSideAd1" class="ad-slot"></div><div id="watchSideAd2" class="ad-slot"></div></aside></div>`;
+adSlots();ad("#watchRelatedAd",AD_UNIT_468);
+$("#watchLike").onclick=()=>toggleLike(v.id);$("#watchShare").onclick=()=>share(v);$("#copyLink").onclick=()=>navigator.clipboard?.writeText(location.href).then(()=>alert("Link copied")).catch(()=>{});$("#playerIssue").onclick=()=>{$("#reportReason").value="Broken or misleading link";$("#reportDetails").focus();$("#reportForm").scrollIntoView({behavior:"smooth",block:"center"})};$("#reportForm").onsubmit=e=>{e.preventDefault();let subject=encodeURIComponent("MyDesi69 report: "+v.title+" — "+$("#reportReason").value);let body=encodeURIComponent("Video: "+location.href+"\nReason: "+$("#reportReason").value+"\nDetails: "+$("#reportDetails").value);location.href="mailto:reports@mydesi69.com?subject="+subject+"&body="+body}}
+function toggleLike(id){let a=likes(),counts=read("md69_like_counts",{});if(a[id]){delete a[id];counts[id]=Math.max(0,Number(counts[id]||0)-1)}else{a[id]=true;counts[id]=Number(counts[id]||0)+1}localStorage.setItem("md69_local_likes",JSON.stringify(a));localStorage.setItem("md69_like_counts",JSON.stringify(counts));render();let v=videos().find(x=>String(x.id)===String(id));if(v&&new URLSearchParams(location.search).has("watch"))watch(v)}
+async function share(v){let url=location.origin+location.pathname+"?watch="+encodeURIComponent(v.id);try{if(navigator.share)await navigator.share({title:v.title,text:"Watch on Mydesi69",url});else{await navigator.clipboard.writeText(url);alert("Link copied")}}catch{}}
+let currentPage=1,sort="latest";
+function render(){
+  setPageSEO(null);
+  let q=$("#search").value.trim().toLowerCase(),arr=videos().filter(v=>v.published);
+  const allPublished=videos().filter(v=>v.published);
+  const cats=[...new Set(allPublished.flatMap(v=>videoCategories(v)))].sort((a,b)=>a.localeCompare(b));
+  const activeCat=new URLSearchParams(location.search).get("category")||"";
+  const nav=$("#categoryNav");if(nav)nav.innerHTML=`<a href="${location.pathname}" class="${!activeCat?"active":""}">All videos</a>`+cats.map(c=>`<a href="?category=${encodeURIComponent(c)}" class="${activeCat.toLowerCase()===c.toLowerCase()?"active":""}">${esc(c)}</a>`).join("");
+  let cat=new URLSearchParams(location.search).get("category");
+  if(cat)arr=arr.filter(v=>videoCategories(v).some(c=>c.toLowerCase()===cat.toLowerCase()));
+  arr=arr.filter(v=>(v.title+" "+videoCategories(v).join(" ")+" "+cleanTags(v).join(" ")+" "+cleanKeywords(v).join(" ")+" "+(v.description||"")).toLowerCase().includes(q));
+  if(sort==="popular")arr.sort((a,b)=>b.views-a.views);
+  else if(sort==="liked")arr.sort((a,b)=>countLikes(b.id)-countLikes(a.id));
+  else arr.sort((a,b)=>(b.created||0)-(a.created||0));
+
+  const perPage=20;
+  const pageWindow=5;
+  const total=Math.max(1,Math.ceil(arr.length/perPage));
+  if(currentPage>total)currentPage=total;
+  if(currentPage<1)currentPage=1;
+
+  const pageItems=arr.slice((currentPage-1)*perPage,currentPage*perPage);
+  let gridHTML="";
+  pageItems.forEach((item,index)=>{
+    gridHTML+=card(item);
+    if((index+1)%6===0 && index<pageItems.length-1){
+      const adId=`feedAd${currentPage}_${index+1}`;
+      gridHTML+=`<div class="ad-slot grid-ad" id="${adId}" aria-label="Advertisement"></div>`;
+    }
+  });
+  $("#grid").innerHTML=gridHTML||'<div class="empty">No posts found.</div>';
+  if(!new URLSearchParams(location.search).has("watch")){
+    document.querySelectorAll(".grid-ad").forEach(el=>ad("#"+el.id,AD_UNIT_468));
+  }
+
+  const windowStart=Math.floor((currentPage-1)/pageWindow)*pageWindow+1;
+  const windowEnd=Math.min(total,windowStart+pageWindow-1);
+  let pagerHTML="";
+  if(windowStart>1){
+    pagerHTML+=`<button class="btn" data-page="${windowStart-1}" aria-label="Previous page numbers">«</button>`;
+  }
+  for(let page=windowStart;page<=windowEnd;page++){
+    pagerHTML+=`<button class="btn ${currentPage===page?"active":""}" data-page="${page}">${page}</button>`;
+  }
+  if(windowEnd<total){
+    pagerHTML+=`<button class="btn" data-page="${windowEnd+1}" aria-label="Next page numbers">»</button>`;
+  }
+  $("#pager").innerHTML=pagerHTML;
+}
+// Keep pagination and search in browser history so Android/browser Back and Forward
+// restore the previous catalogue state without changing video records or site data.
+function md69HistoryState(){
+  return {md69Catalog:true,page:currentPage,search:$("#search").value||""};
+}
+function md69PushCatalogState(){
+  const state=md69HistoryState();
+  history.pushState(state,"",location.pathname+location.search+location.hash);
+}
+function md69RestoreCatalogState(state){
+  if(!state||!state.md69Catalog)return;
+  currentPage=Math.max(1,Number(state.page)||1);
+  $("#search").value=String(state.search||"");
+  render();
+}
+history.replaceState(md69HistoryState(),"",location.pathname+location.search+location.hash);
+window.addEventListener("popstate",e=>{
+  if(e.state&&e.state.md69Catalog){
+    md69RestoreCatalogState(e.state);
+    return;
+  }
+  // A watch URL is handled by the normal page load/navigation path.
+  if(!new URLSearchParams(location.search).has("watch")){
+    currentPage=1;
+    $("#search").value="";
+    render();
+  }
+});
+let md69SearchHistoryPending=false;
+$("#search").oninput=()=>{
+  currentPage=1;
+  render();
+  if(!md69SearchHistoryPending){
+    md69PushCatalogState();
+    md69SearchHistoryPending=true;
+  }else{
+    history.replaceState(md69HistoryState(),"",location.pathname+location.search+location.hash);
+  }
+};
+$("#searchForm").onsubmit=e=>{
+  e.preventDefault();
+  currentPage=1;
+  md69PushCatalogState();
+  md69SearchHistoryPending=false;
+  render();
+  $("#grid").scrollIntoView({behavior:"smooth"});
+};
+$("#pager").onclick=e=>{
+  const button=e.target.closest("button[data-page]");
+  if(!button)return;
+  const nextPage=Math.max(1,Number(button.dataset.page)||1);
+  if(nextPage===currentPage)return;
+  currentPage=nextPage;
+  md69PushCatalogState();
+  render();
+  $("#grid").scrollIntoView({behavior:"smooth"});
+};$("#grid").onclick=e=>{let b=e.target.closest("[data-like]");if(b){e.preventDefault();toggleLike(b.dataset.like);return}let s=e.target.closest("[data-share]");if(s){e.preventDefault();let v=videos().find(x=>String(x.id)===s.dataset.share);if(v)share(v)}};
+document.addEventListener("error",e=>{if(e.target&&e.target.tagName==="IMG"){const img=e.target;img.style.display="none";const f=document.createElement("span");f.className="fallback";f.textContent="Poster unavailable";img.parentElement?.append(f)}},true);const infoContent={
+ report:["Report / Takedown","<p>To report a broken link, privacy issue, rights concern or content concern, use the report option on the video page or email <a href=\"mailto:reports@mydesi69.com\">reports@mydesi69.com</a>.</p>"],
+ disclaimer:["Disclaimer","<p>This site is for adults 18+ only. Content should be uploaded and shared only with verified-adult consent and documented distribution rights. Do not upload private, leaked, hidden-camera or non-consensual material.</p>"],
+ privacy:["Privacy","<p>Search and browsing preferences may be stored in your browser. Reports sent by email are handled by the site operator. Do not submit sensitive personal information in report forms.</p>"],
+ terms:["Terms","<p>Use this site only where lawful and only if you are 18 or older. Do not upload, share or request content that violates privacy, consent, copyright or applicable law. Report suspected violations.</p>"]
+};
+document.querySelectorAll("[data-info]").forEach(b=>b.addEventListener("click",()=>{let d=infoContent[b.dataset.info];$("#infoTitle").textContent=d[0];$("#infoBody").innerHTML=d[1];$("#infoModal").hidden=false}));
+$("#closeInfo").onclick=()=>$("#infoModal").hidden=true;
+$("#infoModal").addEventListener("click",e=>{if(e.target.id==="infoModal")$("#infoModal").hidden=true});
+$("#year").textContent=new Date().getFullYear();
+function mapCloudVideo(v){
+  return {
+    ...v,
+    id:v.id,
+    title:v.title||"Untitled video",
+    url:v.video_url||v.url||"",
+    category_name:v.category_name??v.category??v.categoryName??v.category_label??"",
+    categories:v.categories??v.category_names??undefined,
+    tags:parseVideoTags(v.tags),
+    keywords:parseVideoTags(v.keywords??v.keyword??v.seo_keywords),
+    description:v.description||"",
+    thumbnail:v.thumbnail_url||v.thumbnail||"",
+    thumb:v.thumbnail_url||v.thumbnail||"",
+    duration:v.duration_seconds?`${Math.floor(v.duration_seconds/60)}:${String(v.duration_seconds%60).padStart(2,"0")}`:(v.duration||""),
+    slug:v.slug||"",
+    published:v.status==="published",
+    rightsVerified:!!v.rights_verified,
+    created:v.created_at?new Date(v.created_at).getTime():(v.published_at?new Date(v.published_at).getTime():Date.now()),
+    views:Number(v.views||0)
+  };
+}
+function showLoadError(message){
+  const grid=$("#grid");
+  if(!videos().some(v=>v.published)){
+    grid.innerHTML=`<div class="load-state error"><strong>Videos could not be loaded.</strong><br>${esc(message)}<br><small>Check Supabase public SELECT access for published videos.</small></div>`;
+  }
+}
+async function loadPublicVideos(){
+  try{
+    const {data,error}=await md69Supabase
+      .from("videos")
+      .select("*")
+      .eq("status","published")
+      .order("published_at",{ascending:false,nullsFirst:false})
+      .limit(500);
+    if(error)throw error;
+    const cloud=(data||[]).map(mapCloudVideo).filter(v=>v.published&&v.url);
+    // Cloud data is authoritative. Do not overwrite it with the old browser cache.
+    localStorage.setItem(VIDEO_KEY,JSON.stringify(cloud));
+    render();
+    const watchId=new URLSearchParams(location.search).get("watch");
+    if(watchId){const item=cloud.find(v=>String(v.id)===watchId);if(item)watch(item);}
+  }catch(err){
+    console.error("MyDesi69 Supabase catalogue error:",err);
+    showLoadError(err.message||"Supabase connection failed.");
+  }
+}
+let md69AdsActivated=false;
+function activateAdsAfterAgeGate(){
+  if(md69AdsActivated)return;
+  md69AdsActivated=true;
+  // Existing Popunder + Redirect publisher tags: initialize once per page load after age confirmation.
+  // The ad network controls frequency caps, browser eligibility and whether a popunder/redirect is served.
+  const adSources=[
+    "https://carwheelcn.com/14/dc669859d326b5f4f463633930e9386e",
+    "https://sufae.com/1/99c6dd8a3fedf089ce1a1fb31a2229cc"
+  ];
+  adSources.forEach(src=>{
+    const script=document.createElement("script");
+    script.async=true;
+    script.dataset.cfasync="false";
+    script.src=src;
+    document.body.appendChild(script);
+  });
+  adSlots();
+}
+$("#ageEnter").onclick=()=>{
+  sessionStorage.setItem("md69_age_confirmed","1");
+  $("#ageGate").hidden=true;
+  activateAdsAfterAgeGate();
+};
+$("#ageExit").onclick=()=>{document.body.innerHTML='<main style="min-height:100vh;display:grid;place-items:center;background:#111;color:#fff;font:16px Arial;text-align:center;padding:25px">Access is restricted to adults aged 18 or older.</main>';};
+if(sessionStorage.getItem("md69_age_confirmed")==="1"){
+  $("#ageGate").hidden=true;
+  activateAdsAfterAgeGate();
+}
+let initialWatch=new URLSearchParams(location.search).get("watch");
+if(initialWatch){const cached=videos().find(x=>String(x.id)===initialWatch&&x.published);if(cached)watch(cached);else render();}else render();
+loadPublicVideos();
+</script>
+</body></html>
