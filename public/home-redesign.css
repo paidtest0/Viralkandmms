@@ -1,0 +1,322 @@
+
+/* ==========================================
+   MYDESI69 — NEW HOME EXPERIENCE
+   Premium Editorial UI
+========================================== */
+
+:root {
+  --home-bg: #090d16;
+  --home-panel: #131c2b;
+  --home-panel-2: #19263a;
+  --home-border: #2a3b53;
+  --home-text: #f5f7fc;
+  --home-muted: #9baac0;
+  --home-pink: #f05b91;
+  --home-purple: #9565db;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 0%, #202d49 0%, transparent 35%),
+    radial-gradient(ellipse at 95% 15%, #342039 0%, transparent 30%),
+    var(--home-bg) !important;
+  color: var(--home-text) !important;
+}
+
+/* HEADER */
+
+.top {
+  background: rgba(9, 13, 22, .96) !important;
+  border-bottom: 1px solid var(--home-border) !important;
+  backdrop-filter: blur(20px);
+}
+
+.head {
+  max-width: 1450px !important;
+  padding: 15px 22px !important;
+}
+
+.logo {
+  font-size: 28px !important;
+  font-weight: 950 !important;
+  letter-spacing: -1.5px;
+}
+
+.logo b {
+  color: var(--home-pink) !important;
+}
+
+/* SEARCH */
+
+.search input {
+  background: #172235 !important;
+  border: 1px solid #34445d !important;
+  color: white !important;
+  height: 45px !important;
+}
+
+.search-btn {
+  background: linear-gradient(
+    135deg,
+    var(--home-pink),
+    var(--home-purple)
+  ) !important;
+  border: none !important;
+}
+
+/* HOME LAYOUT */
+
+.wrap {
+  max-width: 1450px !important;
+  padding: 22px !important;
+}
+
+#homeView {
+  position: relative;
+}
+
+/* EDITORIAL HOME INTRO */
+
+#homeView::before {
+  content: "MYDESI69  /  VIDEO DISCOVERY";
+  display: block;
+  padding: 17px 20px;
+  margin: 8px 0 18px;
+  background:
+    linear-gradient(110deg, #202d45, #292039 65%, #182338);
+  border: 1px solid #394963;
+  border-radius: 13px;
+  color: #f7b4ce;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+/* CATEGORY NAVIGATION */
+
+.category-nav {
+  display: flex !important;
+  align-items: center;
+  gap: 9px !important;
+  overflow-x: auto !important;
+  padding: 8px 2px 19px !important;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+
+.category-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.category-nav a {
+  flex: 0 0 auto;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 39px;
+  padding: 9px 17px !important;
+  border-radius: 10px !important;
+  background: #172337 !important;
+  border: 1px solid #354862 !important;
+  color: #dce7f7 !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  transition: .2s ease;
+  scroll-snap-align: start;
+}
+
+.category-nav a:hover,
+.category-nav a.active {
+  background: linear-gradient(
+    120deg,
+    var(--home-pink),
+    var(--home-purple)
+  ) !important;
+  border-color: transparent !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+/* VIDEO GRID */
+
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 21px 17px !important;
+}
+
+.post {
+  background: linear-gradient(
+    155deg,
+    #1a2639,
+    #111a29
+  ) !important;
+  border: 1px solid var(--home-border) !important;
+  border-radius: 15px !important;
+  padding: 7px !important;
+  overflow: hidden;
+  box-shadow: 0 9px 25px #0005 !important;
+  transition: .25s ease;
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  border-color: #b75d91 !important;
+  box-shadow: 0 17px 35px #0008 !important;
+}
+
+.thumb {
+  border-radius: 10px !important;
+  overflow: hidden;
+  background: #080d16 !important;
+}
+
+.thumb img {
+  transition: transform .35s ease;
+}
+
+.post:hover .thumb img {
+  transform: scale(1.045);
+}
+
+.post-body {
+  padding: 11px 9px 12px !important;
+}
+
+.post h3 {
+  color: #f5f7fc !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* CATEGORY BUTTONS ON VIDEO CARDS */
+
+.video-categories {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 6px !important;
+  margin: 10px 0 !important;
+}
+
+.category-chip {
+  display: inline-flex !important;
+  align-items: center;
+  padding: 6px 10px !important;
+  border-radius: 7px !important;
+  background: #30233c !important;
+  border: 1px solid #65415f !important;
+  color: #ffc1dc !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  transition: .2s;
+}
+
+.category-chip:hover {
+  background: var(--home-pink) !important;
+  color: white !important;
+}
+
+.meta,
+.post-views {
+  color: var(--home-muted) !important;
+}
+
+/* TAGS */
+
+.tag {
+  background: #18313a !important;
+  border: 1px solid #315d65 !important;
+  color: #a8e8df !important;
+  border-radius: 7px !important;
+}
+
+/* PAGINATION */
+
+.pager {
+  gap: 8px !important;
+  margin: 28px 0 !important;
+}
+
+.btn,
+.pager button {
+  background: #19263a !important;
+  border: 1px solid #40536d !important;
+  color: white !important;
+  border-radius: 9px !important;
+  padding: 9px 14px !important;
+}
+
+.btn.active,
+.btn.primary {
+  background: linear-gradient(
+    120deg,
+    var(--home-pink),
+    var(--home-purple)
+  ) !important;
+  border-color: transparent !important;
+}
+
+/* ADS */
+
+.ad-slot {
+  background: #151e2d !important;
+  border: 1px dashed #3b4d65 !important;
+  border-radius: 12px !important;
+}
+
+/* FOOTER */
+
+.footer {
+  border-color: var(--home-border) !important;
+  color: var(--home-muted) !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media(max-width: 700px) {
+  .head {
+    padding: 10px !important;
+  }
+
+  .logo {
+    font-size: 23px !important;
+  }
+
+  .wrap {
+    padding: 13px 10px !important;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 13px 9px !important;
+  }
+
+  .post {
+    border-radius: 11px !important;
+    padding: 5px !important;
+  }
+
+  .post-body {
+    padding: 8px 6px !important;
+  }
+
+  .post h3 {
+    font-size: 12px !important;
+  }
+
+  .category-nav a {
+    min-height: 36px;
+    padding: 8px 13px !important;
+  }
+
+  #homeView::before {
+    padding: 14px;
+    font-size: 10px;
+  }
+}
